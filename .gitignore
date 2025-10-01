@@ -1,0 +1,3 @@
+__pycache__/    # временные файлы Python
+*.pyc           # скомпилированные файлы Python  
+.DS_Store       # служебный файл MacOS
